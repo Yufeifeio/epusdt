@@ -30,6 +30,8 @@ type (
 	Registration        = feed.Registration
 	Termination         = feed.Termination
 	SubscriptionReceipt = feed.SubscriptionReceipt
+	Reconciliation      = feed.Reconciliation
+	Reconciler          = feed.Reconciler
 	Delivery            = feed.Delivery
 	Feed                = feed.Feed
 	Client              = feed.Client
@@ -39,6 +41,7 @@ type (
 	ManagementCapabilities = nodes.ManagementCapabilities
 	RouteInventory         = nodes.RouteInventory
 	NodeRoute              = nodes.Route
+	LookupAttempt          = nodes.LookupAttempt
 	NodeRegistry           = nodes.NodeRegistry
 	Node                   = nodes.Node
 	NodeOptions            = nodes.NodeOptions
